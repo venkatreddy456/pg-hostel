@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Girls PG Hostel Management System</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+}
+
+.header{
+    background:#e91e63;
+    color:#fff;
+    padding:15px 30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.header button{
+    padding:10px 20px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    margin-left:10px;
+    background:#fff;
+    color:#e91e63;
+    font-weight:bold;
+}
+
+.container{
+    display:flex;
+}
+
+.sidebar{
+    width:230px;
+    min-height:100vh;
+    background:#2c3e50;
+    color:#fff;
+}
+
+.sidebar h2{
+    text-align:center;
+    padding:20px;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar ul li{
+    padding:15px 20px;
+    border-bottom:1px solid #3f5368;
+    cursor:pointer;
+}
+
+.sidebar ul li:hover{
+    background:#34495e;
+}
+
+.main{
+    flex:1;
+    padding:20px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#fff;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+    text-align:center;
+}
+
+.card h3{
+    color:#555;
+    margin-bottom:10px;
+}
+
+.card h1{
+    color:#2196f3;
+}
+
+table{
+    width:100%;
+    margin-top:30px;
+    border-collapse:collapse;
+    background:#fff;
+}
+
+table th{
+    background:#e91e63;
+    color:#fff;
+}
+
+table th,
+table td{
+    padding:12px;
+    border:1px solid #ddd;
+    text-align:center;
+}
+
+.footer{
+    text-align:center;
+    padding:15px;
+    background:#2c3e50;
+    color:#fff;
+    margin-top:20px;
+}
+</style>
+
+</head>
+<body>
+
+<div class="header">
+    <h2>Girls PG Hostel Management System</h2>
+
+    <div>
+        <button onclick="login()">Login</button>
+        <button onclick="register()">Register</button>
+    </div>
+</div>
+
+<div class="container">
+
+<div class="sidebar">
+
+<h2>Dashboard</h2>
+
+<ul>
+<li>🏠 Dashboard</li>
+<li>👩 Students</li>
+<li>🛏 Rooms</li>
+<li>📅 Bookings</li>
+<li>💰 Payments</li>
+<li>📊 Reports</li>
+<li>⚙ Settings</li>
+<li>🚪 Logout</li>
+</ul>
+
+</div>
+
+<div class="main">
+
+<div class="cards">
+
+<div class="card">
+<h3>Total Rooms</h3>
+<h1>50</h1>
+</div>
+
+<div class="card">
+<h3>Total Students</h3>
+<h1>180</h1>
+</div>
+
+<div class="card">
+<h3>Available Rooms</h3>
+<h1>12</h1>
+</div>
+
+<div class="card">
+<h3>Booked Rooms</h3>
+<h1>38</h1>
+</div>
+
+<div class="card">
+<h3>Monthly Income</h3>
+<h1>₹2,80,000</h1>
+</div>
+
+<div class="card">
+<h3>Pending Rent</h3>
+<h1>₹35,000</h1>
+</div>
+
+</div>
+
+<table>
+
+<tr>
+<th>Student Name</th>
+<th>Room No</th>
+<th>Mobile</th>
+<th>Status</th>
+</tr>
+
+<tr>
+<td>Priya</td>
+<td>101</td>
+<td>9876543210</td>
+<td>Active</td>
+</tr>
+
+<tr>
+<td>Sneha</td>
+<td>102</td>
+<td>9876543211</td>
+<td>Active</td>
+</tr>
+
+<tr>
+<td>Anjali</td>
+<td>103</td>
+<td>9876543212</td>
+<td>Pending</td>
+</tr>
+
+<tr>
+<td>Kavya</td>
+<td>104</td>
+<td>9876543213</td>
+<td>Active</td>
+</tr>
+
+</table>
+
+</div>
+
+</div>
+
+<div class="footer">
+© 2026 Girls PG Hostel Management System
+</div>
+
+<script>
+
+function login(){
+    alert("Login Page");
+}
+
+function register(){
+    alert("Registration Page");
+}
+
+</script>
+
+</body>
+</html>
